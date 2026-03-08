@@ -23,7 +23,7 @@ modify and tinker with it.
 
 I chose the NXP MCM-iMX93 SoM because it seemed like the best fit for PulsePhone. It has everything I needed built in: MIPI-DSI, CSI-2, and dual Cortex-A55 cores running at up to 1.7GHz, which are more than capable of running Linux and a lightweight UI. It's not a powerhouse by smartphone standards, but that's not what PulsePhone needs. It's efficient, well-suited for embedded Linux, and has a small enough footprint to work within the size constraints of the project.
 
-### Why an SoM at all?
+### Why an SoM?
 
 An SoM (System on Module) is best for PulsePhone since it prevents lots of hassle that comes with routing a SoC on a board.
 DDR traces are a mess to route and require multiple layers, which makes production costs **VERY** expensive. It also lets me
@@ -66,7 +66,7 @@ PulsePhone currently uses a centralized power system where all boosting and regu
 
 ---
 
-## What's deliberately excluded (Rev 1)
+## What's excluded (Rev 1)
 
 WiFi and Bluetooth are **not** included in the first revision for PulsePhone, since it delays development time for just simply getting a boot. The circuitry and design that comes with radio signals is very complicated, and will just get in the way of more **crucial** module development.
 
