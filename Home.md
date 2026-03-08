@@ -14,8 +14,8 @@ PulsePhone is an open-source initiative for a modular phone. It runs on the MCM-
 goal is to be a modular phone with interchangeable parts (like cameras, displays, wifi, etc). For me it's a project 
 I have been working on to deepen my understanding of embedded hardware, and embedded programming.
 
->This is not a consumer product — it's a learning platform and a demonstration of
-system-level embedded hardware design.
+>This is not a consumer product. It's a learning platform and a demonstration of
+embedded hardware design.
 
 ## Where to start
 
