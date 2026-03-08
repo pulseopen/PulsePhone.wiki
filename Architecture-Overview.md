@@ -59,9 +59,15 @@ adapted to a manufacturers pin-out instead of the whole main/mother board.
 ---
 
 ## Power System
-<!-- TP4056 charger, XL1509 buck converter, battery system. Key decisions. -->
+
+For the power system I chose to keep it simple for the first revision, since I'm just trying to get the phone to turn on. The TP4056 has its cons as a linear charger, that comes with less efficiency and dissipating the voltage difference as heat, but it gets the job done for simple testing. PulsePhone uses 2 ICs to manage voltage output (a buck converter, and a regulator) for 3.3V and 5V outputs.
+
+PulsePhone currently uses a centralized power system where all boosting and regulating happens on the main board, this has may have slight issues with noise, but smoothing capacitors are used to mitigate it.
 
 ---
 
 ## What's deliberately excluded (Rev 1)
-<!-- WiFi, Bluetooth — why you left them out and what Rev 2 looks like -->
+
+WiFi and Bluetooth are **not** included in the first revision for PulsePhone, since it delays development time for just simply getting a boot. The circuitry and design that comes with radio signals is very complicated, and will just get in the way of more **crucial** module development.
+
+> WiFi and Bluetooth are planned for the second revision (Rev 2) once Rev 1 boots, and works fine.
