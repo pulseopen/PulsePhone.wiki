@@ -39,40 +39,30 @@ PulsePhone uses buck converters and DC-DC boost ICs to manage different voltages
 ## Display Interface
 
 ### MIPI-DSI
-<!-- How does the main board expose DSI to the display module? -->
+The main board routes MIPI-DSI traces from the SoM to the DF40C connector. The differential lines are sensitive to noise so impedance is very controlled on them.
 
 ### MBI-LITE Connector
-<!-- How does the DF40 connector fit in? What signals does it carry to the display module? -->
+The DF40C connector is used for its slim profile, and mechanical stability (with affordability as a plus). The MBI-LITE specification
+ties the project together by allowing for a standardized but still **customizable** pin configuration for the DF40C connectors. It requires detailed documentation to mitigate any issues that could be caused by a less strict specification.
 
 ---
 
 ## Debug Access
 
-<!-- Why is this critical for Rev 1 bringup? What headers/test points are exposed? -->
-
 | Interface | Purpose |
 |---|---|
-| UART header | |
-| Power test points | |
+| UART header | Watching boot process closely and catching any errors |
+| Power test points | Used to monitor power noise and voltage|
+| DSI test points | Used to test DSI differential pairs for signal coupling and noise |
 
 ---
 
 ## Known Issues & Rev 1 Risks
 
-<!-- Be honest here. What might not work? What are you watching closely during bringup?
-     This shows engineering maturity, not weakness. -->
-
 | Risk | Mitigation |
 |---|---|
-| | |
-
----
-
-## Rev 1 Bringup Checklist
-
-- [ ] 
-- [ ] 
-- [ ] 
+| Power System instability|Closely power watching through instruments|
+| Broken Ground Plane | Close monitoring to see if it is necessary to change PCB stack-up |
 
 ---
 
