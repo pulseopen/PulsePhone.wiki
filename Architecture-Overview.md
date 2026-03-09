@@ -19,7 +19,7 @@ modify and tinker with it.
 
 ## Diagram
 
-<img width="2500" height="800" alt="Untitled_2026-03-08_14-37-37" src="https://github.com/user-attachments/assets/56d5509f-c92d-448c-afb4-f55de15cc331" />
+<img style="width:100%;height:auto" alt="Untitled_2026-03-08_14-37-37" src="https://github.com/user-attachments/assets/56d5509f-c92d-448c-afb4-f55de15cc331" />
 
 ---
 ## System-on-Module Choice
