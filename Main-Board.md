@@ -61,7 +61,7 @@ ties the project together by allowing for a standardized but still **customizabl
 
 | Risk | Mitigation |
 |---|---|
-| Power System instability|Closely power watching through instruments|
+| Power System instability|Closely watching power through instruments|
 | Broken Ground Plane | Close monitoring to see if it is necessary to change PCB stack-up |
 
 ---
